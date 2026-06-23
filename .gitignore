@@ -1,0 +1,8 @@
+.godot/
+*.import
+export_presets.cfg
+build/
+.DS_Store
+create_presets.gd
+test_presets.gd
+test_presets_output.cfg
